@@ -137,10 +137,6 @@ By default, nothing. Deleting the plugin leaves your settings in place, so reins
 
    ![Check a page screen](https://ps.w.org/pragma-auto-cache-busting-for-css-js/assets/screenshot-3.png)
 
-4. The "Exclude this page" box on the edit screen of any page, post, or public custom post type.
-
-   ![Exclude this page box](https://ps.w.org/pragma-auto-cache-busting-for-css-js/assets/screenshot-4.png)
-
 ## Changelog
 
 ### 1.0.0

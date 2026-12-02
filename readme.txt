@@ -123,7 +123,6 @@ By default, nothing. Deleting the plugin leaves your settings in place, so reins
 1. Settings: switch file types and image versioning on or off, choose how versions are worked out, see which page caches will be cleared, and refresh every version in one click.
 2. Exclusions: leave out post types, themes, plugins, specific files, or single pages, with bulk import and export.
 3. Check a page: every CSS and JS file on a page, with the version each one ends up with.
-4. The "Exclude this page" box on the edit screen of any page, post, or public custom post type.
 
 == Changelog ==
 
